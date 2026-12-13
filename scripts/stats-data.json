@@ -1,41 +1,41 @@
 {
  "schema": 1,
  "owner": "Dax233",
- "updated": "2026-12-12T20:21:30.667Z",
+ "updated": "2026-12-13T20:22:18.498Z",
  "year": 2026,
  "metrics": {
   "stars": 26,
   "followers": 28,
   "repos": 52,
-  "contributions": 766
+  "contributions": 776
  },
  "streak": {
-  "current": 14,
-  "longest": 14
+  "current": 15,
+  "longest": 15
  },
- "activeDays": 84,
+ "activeDays": 85,
  "languages": {
-  "totalBytes": 4124918,
+  "totalBytes": 4208716,
   "items": [
    {
     "name": "JavaScript",
-    "bytes": 2472150,
-    "pct": 59.9
+    "bytes": 2552755,
+    "pct": 60.7
    },
    {
     "name": "Python",
-    "bytes": 921272,
-    "pct": 22.3
+    "bytes": 923963,
+    "pct": 22
    },
    {
     "name": "TypeScript",
-    "bytes": 233407,
-    "pct": 5.7
+    "bytes": 233909,
+    "pct": 5.6
    },
    {
     "name": "CSS",
     "bytes": 192963,
-    "pct": 4.7
+    "pct": 4.6
    },
    {
     "name": "HTML",
@@ -45,7 +45,7 @@
    {
     "name": "PHP",
     "bytes": 110977,
-    "pct": 2.7
+    "pct": 2.6
    },
    {
     "name": "Vue",
