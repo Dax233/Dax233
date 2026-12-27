@@ -1,46 +1,46 @@
 {
  "schema": 1,
  "owner": "Dax233",
- "updated": "2026-12-26T20:18:38.115Z",
+ "updated": "2026-12-27T20:18:49.525Z",
  "year": 2026,
  "metrics": {
   "stars": 28,
-  "followers": 28,
-  "repos": 52,
-  "contributions": 1300
+  "followers": 26,
+  "repos": 51,
+  "contributions": 1314
  },
  "streak": {
-  "current": 1,
+  "current": 2,
   "longest": 26
  },
- "activeDays": 119,
+ "activeDays": 120,
  "languages": {
-  "totalBytes": 4222459,
+  "totalBytes": 4195011,
   "items": [
    {
     "name": "JavaScript",
     "bytes": 2566498,
-    "pct": 60.8
+    "pct": 61.2
    },
    {
     "name": "Python",
-    "bytes": 923963,
-    "pct": 21.9
+    "bytes": 915363,
+    "pct": 21.8
    },
    {
     "name": "TypeScript",
     "bytes": 233909,
-    "pct": 5.5
+    "pct": 5.6
    },
    {
     "name": "CSS",
-    "bytes": 192963,
-    "pct": 4.6
+    "bytes": 190348,
+    "pct": 4.5
    },
    {
     "name": "HTML",
-    "bytes": 157912,
-    "pct": 3.7
+    "bytes": 141679,
+    "pct": 3.4
    },
    {
     "name": "PHP",
